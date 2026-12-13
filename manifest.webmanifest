@@ -1,0 +1,23 @@
+{
+  "name": "Дневник трейдера",
+  "short_name": "Сделки",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "ru",
+  "theme_color": "#090e15",
+  "background_color": "#090e15",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "./icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}

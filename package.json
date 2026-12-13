@@ -1,0 +1,19 @@
+{
+  "name": "br15-diary",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Дневник трейдера с офлайн-хранением на устройстве",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0"
+  }
+}
